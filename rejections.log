@@ -1,0 +1,92 @@
+2025-06-02T20:32:51.305Z
+       error: 
+       unhandledRejection: Something failed miserably!
+Error: Something failed miserably!
+    at Object.<anonymous> (C:\Users\LEGION\Desktop\moviedb-server\server.js:27:26)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-06-02T20:33:12.897Z
+       error: 
+       unhandledRejection: Something failed miserably!
+Error: Something failed miserably!
+    at Object.<anonymous> (C:\Users\LEGION\Desktop\moviedb-server\server.js:27:26)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-06-02T20:38:31.330Z
+       error: 
+       unhandledRejection: Something failed miserably!
+Error: Something failed miserably!
+    at Object.<anonymous> (C:\Users\LEGION\Desktop\moviedb-server\server.js:27:26)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-06-04T02:53:22.704Z
+       error: 
+       unhandledRejection: Something failed miserably!
+Error: Something failed miserably!
+    at Object.<anonymous> (C:\Users\LEGION\Desktop\moviedb-server\server.js:27:26)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-06-04T02:55:49.774Z
+       error: 
+       unhandledRejection: Something failed miserably!
+Error: Something failed miserably!
+    at Object.<anonymous> (C:\Users\LEGION\Desktop\moviedb-server\server.js:26:26)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-06-04T03:02:39.405Z
+       error: 
+       unhandledRejection: Something failed miserably!
+Error: Something failed miserably!
+    at Object.<anonymous> (C:\Users\LEGION\Desktop\moviedb-server\server.js:26:26)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-06-04T03:06:16.710Z
+       error: 
+       unhandledRejection: The `uri` parameter to `openUri()` must be a string, got "undefined". Make sure the first parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.
+MongooseError: The `uri` parameter to `openUri()` must be a string, got "undefined". Make sure the first parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.
+    at NativeConnection.createClient (C:\Users\LEGION\Desktop\moviedb-server\node_modules\mongoose\lib\drivers\node-mongodb-native\connection.js:236:11)
+    at NativeConnection.openUri (C:\Users\LEGION\Desktop\moviedb-server\node_modules\mongoose\lib\connection.js:1071:34)
+    at Mongoose.connect (C:\Users\LEGION\Desktop\moviedb-server\node_modules\mongoose\lib\mongoose.js:450:15)
+    at module.exports (C:\Users\LEGION\Desktop\moviedb-server\startup\db.js:6:12)
+    at Object.<anonymous> (C:\Users\LEGION\Desktop\moviedb-server\server.js:12:24)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
